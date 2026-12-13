@@ -50,10 +50,36 @@ export const COURSE_DATA: CourseData = {
       accentColor: '#ffffff',
       lessons: [
         {
+          id: 'l-16-0',
+          moduleId: 'mod-16',
+          moduleName: 'Essencial: Orbiex',
+          number: '01',
+          title: 'Assista Primeiro — Guia Oficial Orbiex',
+          duration: '720p HD',
+          videoUrl: 'https://stream.cakto.com.br/35a6c291-8205-475b-bb8f-054c75d27e7a/720p/video.m3u8',
+          coverImage: '/assets/capas-modulos/modulo-16-orbiex.jpg',
+          description:
+            'Aula essencial de abertura do módulo Orbiex: assista primeiro antes de avançar para os formatos práticos.',
+          fullContent:
+            'Esta é a aula principal de introdução e direcionamento do módulo Orbiex. Assista do início ao fim antes de aplicar os formatos Mirror no Face, No Face e Formato POV para garantir máxima performance na sua operação.',
+          takeaways: [
+            'Visão geral estratégica de como extrair o máximo do módulo Orbiex.',
+            'Ordem correta de execução para aplicar os formatos de alta conversão.',
+            'Boas práticas essenciais antes de publicar seus primeiros vídeos.',
+          ],
+          checklist: [
+            'Assistir à aula completa antes de ir para os formatos',
+            'Anotar os pontos principais de estratégia',
+            'Avançar para a Aula 02 (Mirror no Face)',
+          ],
+          attachments: [],
+          comments: [],
+        },
+        {
           id: 'l-16-1',
           moduleId: 'mod-16',
-          moduleName: 'Módulo 16: Orbiex',
-          number: '01',
+          moduleName: 'Essencial: Orbiex',
+          number: '02',
           title: 'Mirror no Face',
           duration: '1080p Full HD',
           videoUrl: 'https://stream.cakto.com.br/80a8bfad-9a56-4ed7-8a8b-e7e52b258e32/1080p/video.m3u8',
@@ -78,8 +104,8 @@ export const COURSE_DATA: CourseData = {
         {
           id: 'l-16-2',
           moduleId: 'mod-16',
-          moduleName: 'Módulo 16: Orbiex',
-          number: '02',
+          moduleName: 'Essencial: Orbiex',
+          number: '03',
           title: 'No Face',
           duration: '1080p Full HD',
           videoUrl: 'https://stream.cakto.com.br/04c5a8d8-9a28-4c8c-b36d-323e5e1cee54/1080p/video.m3u8',
@@ -104,8 +130,8 @@ export const COURSE_DATA: CourseData = {
         {
           id: 'l-16-3',
           moduleId: 'mod-16',
-          moduleName: 'Módulo 16: Orbiex',
-          number: '03',
+          moduleName: 'Essencial: Orbiex',
+          number: '04',
           title: 'Formato POV',
           duration: '1080p Full HD',
           videoUrl: 'https://stream.cakto.com.br/e9d30fb8-40a7-4c6a-8c79-10c184416fa5/1080p/video.m3u8',
