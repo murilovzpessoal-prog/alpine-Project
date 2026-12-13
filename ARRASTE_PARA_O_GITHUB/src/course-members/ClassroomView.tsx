@@ -771,8 +771,12 @@ export function ClassroomView({
                         className="flex w-full items-center justify-between p-3.5 text-left hover:bg-white/[0.03] transition"
                       >
                         <div className="min-w-0 pr-2">
-                          <span className="text-[9.5px] font-black uppercase tracking-wider text-white/50 block">
-                            MÓDULO {mod.number}
+                          <span
+                            className={`text-[9.5px] font-black uppercase tracking-wider block ${
+                              mod.id === 'mod-16' ? 'text-[#d4af37]' : 'text-white/50'
+                            }`}
+                          >
+                            {mod.id === 'mod-16' ? 'ESSENCIAL' : `MÓDULO ${mod.number}`}
                           </span>
                           <h4 className="text-[13px] font-bold text-white truncate">
                             {mod.title}

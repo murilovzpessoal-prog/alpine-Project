@@ -180,9 +180,15 @@ export function CourseDashboard({
 
                 {/* ── TOPO DO CARD: Badge minimalista discreta + Status Concluído ── */}
                 <div className="relative z-10 p-4 sm:p-5 flex items-center justify-between">
-                  <span className="rounded-full border border-white/20 bg-black/60 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-white/90 backdrop-blur-md shadow">
-                    MÓDULO {module.number}
-                  </span>
+                  {module.id === 'mod-16' ? (
+                    <span className="rounded-full border border-[#d4af37]/70 bg-black/75 px-3.5 py-1 text-[10px] font-black uppercase tracking-widest text-[#f5df93] backdrop-blur-md shadow-[0_0_18px_rgba(212,175,55,0.35)]">
+                      ESSENCIAL
+                    </span>
+                  ) : (
+                    <span className="rounded-full border border-white/20 bg-black/60 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-white/90 backdrop-blur-md shadow">
+                      MÓDULO {module.number}
+                    </span>
+                  )}
 
                   <div className="flex items-center gap-1.5">
                     {isModuleComplete && (
